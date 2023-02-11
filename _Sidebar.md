@@ -9,3 +9,4 @@
 
 [home]: https://github.com/WSU-4110/rooMe/wiki
 [S1]: https://github.com/WSU-4110/rooMe/wiki/Sprint-1
+[M1]: https://github.com/WSU-4110/rooMe/wiki/Meeting-1-on-01-21-2023
