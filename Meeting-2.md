@@ -12,7 +12,7 @@
 * We worked on creating the first presentation and divided the slides among us.
 * Determined a time to meet every week.
 * Came up with the features of each page on the website.
-* Briefly discussed our objectives for each sprint.
+* Briefly discussed our goals for each sprint.
 * Divided responsibilities 
    * Charika Jangili: Home Page and Login Page 
    * Sai Sravani Sure: Backend Development
