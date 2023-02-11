@@ -5,5 +5,3 @@
 * Start creating the skeleton of the web app.
 * Implement a privacy policy that will provide information to the users about how their data is used.
 
-# Objectives to continue:
-Currently working towards accomplishing these objectives.
