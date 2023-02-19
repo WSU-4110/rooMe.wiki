@@ -12,6 +12,7 @@
 * [Meeting 5 on 02/05/2023][M5]
 * [Meeting 6 on 02/07/2023][M6]
 * [Meeting 7 on 02/011/2023][M7]
+* [Scrum Meeting 8 on 02/14/2023][M8]
 
 [home]: https://github.com/WSU-4110/rooMe/wiki
 [S1]: https://github.com/WSU-4110/rooMe/wiki/Sprint-1
@@ -22,3 +23,4 @@
 [M5]: https://github.com/WSU-4110/rooMe/wiki/Meeting-5 
 [M6]: https://github.com/WSU-4110/rooMe/wiki/Meeting-6
 [M7]: https://github.com/WSU-4110/rooMe/wiki/Meeting-7
+[M8]: https://github.com/WSU-4110/rooMe/wiki/Scrum-Meeting-8
