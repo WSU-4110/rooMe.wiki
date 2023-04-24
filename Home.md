@@ -18,8 +18,8 @@ Technology Stack:
 * Firebase
 
 <br> 
-### Sprint 1
-Sign-up/Sign-in page working.
-Skeleton version of the rest of the pages.
+###Sprint 1
+Sign-up/Sign-in page working.<br> 
+Skeleton version of the rest of the pages.<br> 
 Navbar working and links to the other pages. 
 
