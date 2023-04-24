@@ -18,8 +18,16 @@ Technology Stack:
 * Firebase
 
 <br> 
-Sprint 1.<br> 
+Sprint 1 <br> 
 Sign-up/Sign-in page working.<br> 
 Skeleton version of the rest of the pages.<br> 
-Navbar working and links to the other pages. 
+Navbar working and links to the other pages. .<br> 
+<br>
+Sprint 2 <br> 
+Most of the styling elements will be done. <br> 
+Profile swiping feature done. <br> 
+Most of the functionalities should be working. <br> 
+<br>
+Sprint 3 <br>
+Final Demo with all of the functionalities working. Work on finalizing styling aspects and bug fixes. <br>
 
