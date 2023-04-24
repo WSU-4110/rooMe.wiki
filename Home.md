@@ -16,3 +16,10 @@ Technology Stack:
 * HTML
 * JavaScript
 * Firebase
+
+<br> 
+### Sprint 1
+Sign-up/Sign-in page working.
+Skeleton version of the rest of the pages.
+Navbar working and links to the other pages. 
+
