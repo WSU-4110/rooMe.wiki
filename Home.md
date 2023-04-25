@@ -1,6 +1,6 @@
 # Welcome to the rooMe wiki!
 
-rooMe is a web app that uses the functionalities of the average dating app to match roommates.
+rooMe is a web app that uses the functionalities of the average dating app to match roommates. Feel free to look at our detailed sprint plans, scrum meetings, and sprint retrospective meetings on our pages. 
 
 rooMe members:
 * Charika Jangili
@@ -18,6 +18,7 @@ Technology Stack:
 * Firebase
 
 <br> 
+<h3>Intial Sprint Plan </h3>
 Sprint 1 <br> 
 Sign-up/Sign-in page working.<br> 
 Skeleton version of the rest of the pages.<br> 
