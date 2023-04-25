@@ -4,6 +4,7 @@
 # Sprint Plans
 * [Sprint 1][S1]
 * [Sprint 2][S2]
+* [Sprint 3][S3]
 
 # Meeting Minutes
 * [Meeting 1 on 01/21/2023][M1]
@@ -19,6 +20,7 @@
 [home]: https://github.com/WSU-4110/rooMe/wiki
 [S1]: https://github.com/WSU-4110/rooMe/wiki/Sprint-1
 [S2]: https://github.com/WSU-4110/rooMe/wiki/Sprint-2
+[S3]: https://github.com/WSU-4110/rooMe/wiki/Sprint-3
 [M1]: https://github.com/WSU-4110/rooMe/wiki/Meeting-1
 [M2]: https://github.com/WSU-4110/rooMe/wiki/Meeting-2
 [M3]: https://github.com/WSU-4110/rooMe/wiki/Meeting-3
