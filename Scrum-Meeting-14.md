@@ -10,13 +10,13 @@
 * Charika tried to create a container to store the liked profiles but was not able to. Need more time.
 * Rukiyah worked and completed the profile image part, where the image is stored in Firebase. 
 * Oloofa Worked on the questions page.
-* Duaa added the filter for beds baths and states and made them funtional.
+* Duaa added the filter for beds baths and states and made them functional.
 * Sai finished working on sending messages.
 
 ## What will we do?
 * Charika will connect all of the pages together, making sure the information is cohesive and styled.
 * Rukiyah will Work on last-minute things for the page.
-* Oloofa Change the page so it asks users one question at a time.
+* Oloofa will Change the page so it asks users one question at a time.
 * Duaa will work on searching the houses by typing them out.
 * Sai will continue to work on displaying messages on the webpage.
 
