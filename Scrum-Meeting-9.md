@@ -1,4 +1,4 @@
-# Date: 02/18/2023
+# Date: 02/21/2023
 ## Participants:
 * Charika Jangili
 * Sai Sravani Sure
@@ -7,19 +7,18 @@
 * Duaa Saeed
 
 ## What did we do?
-* Charika worked on building the intricacies of the login page and the home page.
-* Oloofa worked on enhancing her webpage. 
-* Duaa was successfully able to create the basic feature of sending messages.
-* Rukiyah was successfully able to create sub-web pages.
-* Sai worked on linking all web pages together. 
+* Charika created the logo and worked on the View Profile page including the cards’ layout and sample images. 
+* Oloofa continued to work on the listing page.
+* Duaa helped with API research.
+* Rukiyah did coding for the user information.
+* Sai worked linking all the pages in the backend. 
 
 ## What will we do?
-* Oloofa will continue to research how to use Apartments.com API and will create a design on how the listings should appear.
-* Rukiyah will continue to develop sub-webpages for each feature on the settings page.
-* Sai will work on writing cloud functions and research setting up Google sign-in for the login page.
-* Charika will continue working on user authentication and enhancing web pages for Sprint 1.
-* Duaa will work on the chat page especially working on sending messages to more than one user.
+* Oloofa will continue to research how to use Apartments.com API.
+* Rukiyah will figure out the information needed on the other parts of the settings page.
+* Sai will work on researching and setting up Google sign-in for the login page.
+* Charika will work on the rest of the pages, and direct how the rest of the website would be run.
+* Duaa helped others with their codes.
 
 ## Is there anything in your way?
-* Sai and Charika are new to Firebase so they are watching videos and reading through tutorials.
-* Duaa, Rukiyah, and Oloofa are new to HTML and CSS so they are watching and reading through tutorials too.
+* No from everyone
