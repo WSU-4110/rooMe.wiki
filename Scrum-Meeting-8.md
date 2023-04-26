@@ -7,19 +7,19 @@
 * Duaa Saeed
 
 ## What did we do?
-* Charika worked on building the basic outline of the login page and the home page. Added the necessary fields and created forms to store data.
-* Oloofa also worked on creating the skeleton of the listings page. 
-* Duaa was successfully able to create a user on the chat page and began the basic feature development of sending messages.
-* Rukiyah was successfully able to create the user and security settings page.
+* Charika created the UI for our website. 
+* Oloofa worked on the listing page.
+* Duaa started working on the Chat Page.
+* Rukiyah did research on using HTML/CSS.
 * Sai was successfully able to link the data collected from the create profile page to the database on Firebase. 
 
 ## What will we do?
-* Oloofa will research how to use Apartments.com API for the listings page.
-* Rukiyah will develop sub-webpages for each feature on the settings page.
+* Oloofa will try to insert images on the page.
+* Rukiyah will start working on the settings page.
 * Sai will work on writing cloud functions and linking all web pages together.
-* Charika will work on the user authentication.
-* Duaa will work on enhancing the chat page.
+* Charika will start working on the pages and assist in any way that she can.
+* Duaa will make sure the message sends.
 
 ## Is there anything in your way?
-* Sai and Charika are new to Firebase so they are watching videos and reading through tutorials.
-* Duaa, Rukiyah, and Oloofa are new to HTML and CSS so they are watching and reading through tutorials too.
+* Sai is new to Firebase so she is watching videos and reading through tutorials.
+* Rukiyah is new to HTML and CSS so she is watching and reading through tutorials too.
